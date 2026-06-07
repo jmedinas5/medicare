@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare360 — Investigación UX · UNEMI 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ════════════ HEADER ════════════ -->
+  <header id="top">
+    <div class="header-band"></div>
+    <nav class="navbar">
+      <div class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>MediCare<strong>360</strong></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#introduccion">Introducción</a></li>
+        <li><a href="#metodologia">Metodología</a></li>
+        <li><a href="#personas">Personas</a></li>
+        <li><a href="#hallazgos">Hallazgos</a></li>
+        <li><a href="#innovacion">Innovación</a></li>
+        <li><a href="#equipo">Equipo</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">&#9776;</button>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-label">Grupo N° 7 · C1 5to Semestre · UNEMI 2026</div>
+      <h1>Diseño de Interfaces con Técnicas de Investigación de<br /><em>Experiencia de Usuario</em></h1>
+      <p class="hero-sub">Un sistema hospitalario inteligente construido desde la empatía,<br />la escucha activa y el
+        Design Thinking.</p>
+      <div class="hero-chips">
+        <span>Design Thinking</span>
+        <span>UX Research</span>
+        <span>Sistema Hospitalario</span>
+        <span>SCAMPER</span>
+      </div>
+      <a href="#introduccion" class="btn-hero">Explorar investigación ↓</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat" data-target="4">0 <span>Fases DT</span></div>
+      <div class="stat" data-target="3">0 <span>Personas UX</span></div>
+      <div class="stat" data-target="4">0 <span>Escenarios</span></div>
+      <div class="stat" data-target="10">0 <span>Investigadores</span></div>
+    </div>
+  </header>
+
+  <!-- ════════════ INTRODUCCIÓN ════════════ -->
+  <section id="introduccion" class="section">
+    <div class="container">
+      <div class="section-tag">01 — Introducción</div>
+      <h2>El sistema que sirve a quienes cuidan</h2>
+      <div class="two-col">
+        <div class="col-text">
+          <p>Diseñar una interfaz hospitalaria no es solo una tarea técnica: es asumir responsabilidad real frente a
+            personas en situaciones de estrés, vulnerabilidad e incertidumbre.</p>
+          <p>Médicos que necesitan datos críticos en segundos, enfermeras gestionando múltiples pacientes, familias
+            buscando información sobre sus seres queridos: todos dependen de que el sistema sea <strong>confiable,
+              rápido y fácil de usar</strong>.</p>
+          <p>Nuestro equipo adoptó la filosofía <em>"personas primero, tecnología después"</em>, usando la metodología
+            Design Thinking para escuchar antes de diseñar.</p>
+          <blockquote>"Una buena interfaz no se nota. Simplemente funciona."</blockquote>
+        </div>
+        <div class="col-cards">
+          <div class="info-card accent-orange">
+            <div class="card-icon">🏥</div>
+            <h4>Sistema Web + Móvil</h4>
+            <p>Plataforma integrada para gestión hospitalaria completa</p>
+          </div>
+          <div class="info-card accent-teal">
+            <div class="card-icon">🎯</div>
+            <h4>Centrado en el Usuario</h4>
+            <p>Diseño guiado por necesidades reales del entorno hospitalario</p>
+          </div>
+          <div class="info-card accent-blue">
+            <div class="card-icon">🤖</div>
+            <h4>IA + Voz + Triaje</h4>
+            <p>Asistente inteligente con predicción de tiempos de espera</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ METODOLOGÍA ════════════ -->
+  <section id="metodologia" class="section section-dark">
+    <div class="container">
+      <div class="section-tag light">02 — Metodología</div>
+      <h2>Design Thinking: 5 etapas</h2>
+      <p class="section-desc">Un proceso iterativo centrado en el ser humano que prioriza escuchar antes de diseñar.</p>
+
+      <div class="dt-timeline" id="dtTimeline">
+        <div class="dt-step active" data-step="0">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>🫀 Empatizar</h3>
+            <p>Investigación contextual (Shadowing) con personal de enfermería. Entrevistas en profundidad con médicos
+              de distintas generaciones para entender frustraciones con sistemas actuales.</p>
+          </div>
+        </div>
+        <div class="dt-step" data-step="1">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>🔍 Definir</h3>
+            <p>Customer Journey Maps revelaron que el mayor punto de fricción ocurre durante el triaje. <strong>Insight
+                clave:</strong> "El médico no odia la tecnología; odia que el sistema le demande más atención que el
+              propio paciente."</p>
+          </div>
+        </div>
+        <div class="dt-step" data-step="2">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>💡 Idear</h3>
+            <p>Sesiones de co-diseño y Crazy Eights. Surgió la propuesta de interfaz que <strong>anticipa la
+                información</strong> según la especialidad del médico y permite dictado por voz.</p>
+          </div>
+        </div>
+        <div class="dt-step" data-step="3">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>🛠 Prototipar</h3>
+            <p>Wireframes de baja fidelidad en papel, luego prototipo interactivo en Figma/Adobe XD con "Clinical HUD
+              con Triaje Predictivo", modo oscuro para turnos nocturnos y componentes de voz.</p>
+          </div>
+        </div>
+        <div class="dt-step" data-step="4">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>✅ Probar</h3>
+            <p>Pruebas de usabilidad moderadas con personal médico real. Matriz de Feedback con categorías: qué
+              funcionó, críticas constructivas, nuevas ideas y preguntas surgidas.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dt-nav">
+        <button id="dtPrev" class="dt-btn">← Anterior</button>
+        <div class="dt-dots" id="dtDots"></div>
+        <button id="dtNext" class="dt-btn">Siguiente →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ MAPA DE EMPATÍA ════════════ -->
+  <section id="hallazgos" class="section">
+    <div class="container">
+      <div class="section-tag">03 — Hallazgos</div>
+      <h2>Mapa de Empatía del Paciente</h2>
+      <p class="section-desc">Análisis centrado en el usuario principal: el paciente del sistema hospitalario
+        inteligente.</p>
+
+      <div class="empathy-map">
+        <div class="em-center">
+          <div class="em-avatar">👤</div>
+          <strong>Paciente</strong>
+          <small>Sistema Hospitalario</small>
+        </div>
+        <div class="em-quadrant top-left">
+          <h4>💭 Piensa y Siente</h4>
+          <ul>
+            <li>Desea atención rápida y eficiente</li>
+            <li>Busca información clara sobre su salud</li>
+            <li>Se preocupa por la seguridad de sus datos</li>
+            <li>Siente ansiedad ante los retrasos</li>
+          </ul>
+        </div>
+        <div class="em-quadrant top-right">
+          <h4>👀 Ve</h4>
+          <ul>
+            <li>Largas filas y tiempos de espera</li>
+            <li>Procesos administrativos complejos</li>
+            <li>Creciente uso de tecnología</li>
+            <li>Apps y plataformas digitales de salud</li>
+          </ul>
+        </div>
+        <div class="em-quadrant bottom-left">
+          <h4>👂 Escucha</h4>
+          <ul>
+            <li>Recomendaciones de médicos</li>
+            <li>Opiniones de familiares y amigos</li>
+            <li>Comentarios de otros pacientes</li>
+            <li>Avances tecnológicos en medicina</li>
+          </ul>
+        </div>
+        <div class="em-quadrant bottom-right">
+          <h4>🗣 Dice y Hace</h4>
+          <ul>
+            <li>Solicita citas médicas</li>
+            <li>Consulta resultados de exámenes</li>
+            <li>Utiliza apps y portales de salud</li>
+            <li>Expresa sugerencias o quejas</li>
+          </ul>
+        </div>
+        <div class="em-pains">
+          <h4>😣 Dolores (Pains)</h4>
+          <div class="pain-tags">
+            <span>Tiempos prolongados de espera</span>
+            <span>Difícil acceso a info médica</span>
+            <span>Procesos administrativos lentos</span>
+            <span>Falta de comunicación entre áreas</span>
+            <span>Incertidumbre sobre citas</span>
+          </div>
+        </div>
+        <div class="em-gains">
+          <h4>🌟 Ganancias (Gains)</h4>
+          <div class="gain-tags">
+            <span>Atención médica más rápida</span>
+            <span>Acceso digital al historial</span>
+            <span>Resultados en línea</span>
+            <span>Recordatorios automáticos</span>
+            <span>Mayor satisfacción</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ ENTREVISTAS ════════════ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-tag">03b — Entrevistas</div>
+      <h2>Voces del Entorno Hospitalario</h2>
+      <p class="section-desc">Entrevistas de empatía con 4 perfiles clave del sistema.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="paciente">Paciente</button>
+        <button class="filter-btn" data-filter="medico">Médico</button>
+        <button class="filter-btn" data-filter="admin">Administrativo</button>
+        <button class="filter-btn" data-filter="familiar">Familiar</button>
+      </div>
+
+      <div class="interview-grid" id="interviewGrid">
+        <div class="interview-card" data-category="paciente">
+          <div class="interview-header">
+            <span class="interview-icon">👩</span>
+            <div>
+              <strong>Paciente</strong>
+              <small>Femenino · 25–40 años</small>
+            </div>
+            <span class="category-badge paciente">Paciente</span>
+          </div>
+          <p class="quote">"La principal limitación fue no poder consultar la disponibilidad de horarios ni conocer el
+            estado de mi solicitud en tiempo real."</p>
+          <div class="interview-need">
+            <strong>Necesita:</strong> App móvil para agendar, modificar o cancelar citas con recordatorios automáticos.
+          </div>
+        </div>
+
+        <div class="interview-card" data-category="medico">
+          <div class="interview-header">
+            <span class="interview-icon">👨‍⚕️</span>
+            <div>
+              <strong>Médico</strong>
+              <small>Masculino · 8 años experiencia</small>
+            </div>
+            <span class="category-badge medico">Médico</span>
+          </div>
+          <p class="quote">"Debía acceder a varias plataformas para obtener todos los datos necesarios. Me hubiera
+            gustado contar con toda la información integrada en un solo sistema."</p>
+          <div class="interview-need">
+            <strong>Necesita:</strong> Expedientes centralizados en una única plataforma segura, accesible desde
+            cualquier dispositivo.
+          </div>
+        </div>
+
+        <div class="interview-card" data-category="admin">
+          <div class="interview-header">
+            <span class="interview-icon">👩‍💼</span>
+            <div>
+              <strong>Recepcionista</strong>
+              <small>Femenino · 5 años experiencia</small>
+            </div>
+            <span class="category-badge admin">Administrativo</span>
+          </div>
+          <p class="quote">"El elevado número de pacientes provoca retrasos en el registro y aumenta la posibilidad de
+            errores."</p>
+          <div class="interview-need">
+            <strong>Necesita:</strong> Sistema web que automatice registro, programación de citas y generación de
+            reportes.
+          </div>
+        </div>
+
+        <div class="interview-card" data-category="familiar">
+          <div class="interview-header">
+            <span class="interview-icon">👨‍👩‍👧</span>
+            <div>
+              <strong>Familiar de Paciente</strong>
+              <small>Masculino · 45 años</small>
+            </div>
+            <span class="category-badge familiar">Familiar</span>
+          </div>
+          <p class="quote">"La principal dificultad fue no poder acceder a la información desde casa, lo que implicó
+            desplazamientos innecesarios."</p>
+          <div class="interview-need">
+            <strong>Necesita:</strong> Plataforma en línea para familiares autorizados con resultados y seguimiento del
+            paciente.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ PERSONAS ════════════ -->
+  <section id="personas" class="section">
+    <div class="container">
+      <div class="section-tag">04 — Personas UX</div>
+      <h2>Prototipos de Personas</h2>
+      <p class="section-desc">Arquetipos basados en investigación real para guiar decisiones de diseño.</p>
+
+      <div class="personas-tabs">
+        <button class="persona-tab active" data-persona="0">María Luisa</button>
+        <button class="persona-tab" data-persona="1">Dr. Andrés</button>
+        <button class="persona-tab" data-persona="2">Karina</button>
+      </div>
+
+      <div class="persona-panels">
+
+        <div class="persona-panel active" id="persona-0">
+          <div class="persona-card">
+            <div class="persona-avatar" style="background: var(--orange)">ML</div>
+            <div class="persona-info">
+              <h3>María Luisa Ramírez</h3>
+              <div class="persona-meta">
+                <span>👩 58 años</span>
+                <span>💼 Jubilada</span>
+                <span>📱 Android</span>
+                <span>🔧 Nivel básico–intermedio</span>
+              </div>
+              <div class="persona-quote">"Quiero gestionar mi atención médica sin ir al hospital para cada trámite."
+              </div>
+            </div>
+          </div>
+          <div class="persona-details">
+            <div class="pd-block">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Agendar citas de forma rápida y sencilla</li>
+                <li>Consultar resultados de exámenes y recetas</li>
+                <li>Recibir recordatorios de citas y medicamentos</li>
+              </ul>
+            </div>
+            <div class="pd-block">
+              <h4>⚠️ Frustraciones</h4>
+              <ul>
+                <li>Largas filas de espera</li>
+                <li>Olvidar fechas de consultas</li>
+                <li>Información médica compleja de entender</li>
+              </ul>
+            </div>
+            <div class="pd-block">
+              <h4>💡 Necesidades</h4>
+              <ul>
+                <li>Interfaz con lenguaje claro e intuitivo</li>
+                <li>Acceso al historial desde cualquier lugar</li>
+                <li>Notificaciones automáticas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="persona-panel" id="persona-1">
+          <div class="persona-card">
+            <div class="persona-avatar" style="background: var(--teal)">AM</div>
+            <div class="persona-info">
+              <h3>Dr. Andrés Mendoza</h3>
+              <div class="persona-meta">
+                <span>👨 42 años</span>
+                <span>💼 Médico Internista</span>
+                <span>💻 PC + Tablet</span>
+                <span>🔧 Nivel avanzado</span>
+              </div>
+              <div class="persona-quote">"Necesito toda la información del paciente disponible antes de iniciar la
+                consulta."</div>
+            </div>
+          </div>
+          <div class="persona-details">
+            <div class="pd-block">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Acceder rápidamente al historial clínico</li>
+                <li>Registrar diagnósticos y tratamientos digitalmente</li>
+                <li>Gestionar su agenda médica eficientemente</li>
+              </ul>
+            </div>
+            <div class="pd-block">
+              <h4>⚠️ Frustraciones</h4>
+              <ul>
+                <li>Información incompleta o dispersa</li>
+                <li>Procesos manuales y documentación en papel</li>
+                <li>Sistemas lentos o poco intuitivos</li>
+              </ul>
+            </div>
+            <div class="pd-block">
+              <h4>💡 Necesidades</h4>
+              <ul>
+                <li>Información clínica organizada y actualizada</li>
+                <li>Resultados de exámenes de acceso inmediato</li>
+                <li>Herramientas que reduzcan trabajo administrativo</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="persona-panel" id="persona-2">
+          <div class="persona-card">
+            <div class="persona-avatar" style="background: var(--blue-dark)">KV</div>
+            <div class="persona-info">
+              <h3>Karina Vargas</h3>
+              <div class="persona-meta">
+                <span>👩 30 años</span>
+                <span>💼 Asistente Administrativa</span>
+                <span>🖥 PC de escritorio</span>
+                <span>🔧 Nivel intermedio</span>
+              </div>
+              <div class="persona-quote">"El sistema debería encargarse automáticamente de las confirmaciones para
+                ahorrar tiempo."</div>
+            </div>
+          </div>
+          <div class="persona-details">
+            <div class="pd-block">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Gestionar citas y registros sin errores</li>
+                <li>Reducir la carga de llamadas telefónicas</li>
+                <li>Mantener actualizada la información</li>
+              </ul>
+            </div>
+            <div class="pd-block">
+              <h4>⚠️ Frustraciones</h4>
+              <ul>
+                <li>Saturación de llamadas</li>
+                <li>Duplicidad de datos</li>
+                <li>Procesos administrativos repetitivos</li>
+              </ul>
+            </div>
+            <div class="pd-block">
+              <h4>💡 Necesidades</h4>
+              <ul>
+                <li>Automatización de confirmaciones y recordatorios</li>
+                <li>Registro rápido de pacientes</li>
+                <li>Panel centralizado para gestión diaria</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ JOURNEY MAP ════════════ -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-tag light">05 — Customer Journey Map</div>
+      <h2>Viaje del Usuario Médico en Emergencias</h2>
+      <p class="section-desc">Mapa de experiencia que reveló los puntos críticos de dolor en la jornada hospitalaria.
+      </p>
+
+      <div class="journey-map" id="journeyMap">
+        <div class="journey-step" data-emotion="neutral">
+          <div class="journey-stage">01</div>
+          <h4>Recepción del Paciente</h4>
+          <div class="journey-emotion neutral">😐 Neutral / Concentrado</div>
+          <p>Recibe paciente crítico en camilla. Escucha reporte verbal de paramédicos sobre signos vitales.</p>
+          <div class="journey-pain">
+            <strong>🔴 Dolor:</strong> Sin pre-alerta digital ni datos consolidados antes del arribo.
+          </div>
+          <div class="journey-opp">
+            <strong>💡 Oportunidad:</strong> Push con resumen de triaje 5 min antes de la llegada.
+          </div>
+        </div>
+        <div class="journey-step" data-emotion="frustrated">
+          <div class="journey-stage">02</div>
+          <h4>Búsqueda en Sistema</h4>
+          <div class="journey-emotion frustrated">😤 Frustración</div>
+          <p>Se dirige a la estación de trabajo. Intenta ingresar datos del paciente bajo presión.</p>
+          <div class="journey-pain">
+            <strong>🔴 Dolor:</strong> Buscador no tolera errores tipográficos. Contraseñas complejas repetitivas.
+          </div>
+          <div class="journey-opp">
+            <strong>💡 Oportunidad:</strong> Autenticación biométrica + buscador predictivo + QR en pulsera.
+          </div>
+        </div>
+        <div class="journey-step" data-emotion="anxious">
+          <div class="journey-stage">03</div>
+          <h4>Diagnóstico y Revisión</h4>
+          <div class="journey-emotion anxious">😰 Ansiedad / Alerta</div>
+          <p>Busca antecedentes críticos: alergias, patologías, cirugías recientes en historial disperso.</p>
+          <div class="journey-pain">
+            <strong>🔴 Dolor:</strong> Alergias críticas ocultas o del mismo tamaño que notas administrativas.
+          </div>
+          <div class="journey-opp">
+            <strong>💡 Oportunidad:</strong> Modo Emergencia MIAC: alertas rojas parpadeantes para alergias críticas.
+          </div>
+        </div>
+        <div class="journey-step" data-emotion="very-frustrated">
+          <div class="journey-stage">04</div>
+          <h4>Prescripción Médica</h4>
+          <div class="journey-emotion very-frustrated">😡 Alta Frustración</div>
+          <p>Registra órdenes médicas y dosis para aplicación urgente del equipo de enfermería.</p>
+          <div class="journey-pain">
+            <strong>🔴 Dolor:</strong> Sistema exige códigos de vademécum específicos que ralentizan la prescripción.
+          </div>
+          <div class="journey-opp">
+            <strong>💡 Oportunidad:</strong> Prescripción en 2 toques con protocolos de urgencia + confirmación por voz.
+          </div>
+        </div>
+      </div>
+
+      <!-- Curva emocional -->
+      <div class="emotion-curve-container">
+        <h4>Curva Emocional del Viaje</h4>
+        <canvas id="emotionChart" width="700" height="160"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ SCAMPER ════════════ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-tag">06 — Fase de Ideación</div>
+      <h2>Técnica SCAMPER</h2>
+      <p class="section-desc">7 acciones cognitivas aplicadas al sistema hospitalario para forzar soluciones
+        innovadoras.</p>
+
+      <div class="scamper-grid" id="scamperGrid">
+        <div class="scamper-card" data-letter="S">
+          <div class="scamper-letter">S</div>
+          <h4>Sustituir</h4>
+          <p>Reemplazar sistemas obsoletos por soluciones digitales: telemedicina, registros electrónicos avanzados.</p>
+        </div>
+        <div class="scamper-card" data-letter="C">
+          <div class="scamper-letter">C</div>
+          <h4>Combinar</h4>
+          <p>Integrar sistemas de diagnóstico y tratamiento en una sola plataforma interconectada.</p>
+        </div>
+        <div class="scamper-card" data-letter="A">
+          <div class="scamper-letter">A</div>
+          <h4>Adaptar</h4>
+          <p>Personalizar la atención según las necesidades cambiantes del paciente y demografía.</p>
+        </div>
+        <div class="scamper-card" data-letter="M">
+          <div class="scamper-letter">M</div>
+          <h4>Modificar</h4>
+          <p>Cambiar el diseño y funcionalidad para mejorar la eficiencia y experiencia del paciente.</p>
+        </div>
+        <div class="scamper-card" data-letter="P">
+          <div class="scamper-letter">P</div>
+          <h4>Poner en otros usos</h4>
+          <p>Utilizar recursos y espacios no costosos para fines alternativos fuera de horas pico.</p>
+        </div>
+        <div class="scamper-card" data-letter="E">
+          <div class="scamper-letter">E</div>
+          <h4>Eliminar</h4>
+          <p>Reducir burocracia y procesos redundantes para simplificar el flujo de trabajo y tiempos de espera.</p>
+        </div>
+        <div class="scamper-card" data-letter="R">
+          <div class="scamper-letter">R</div>
+          <h4>Reorganizar</h4>
+          <p>Optimizar la distribución de roles y responsabilidades, y el flujo de pacientes y personal.</p>
+        </div>
+      </div>
+
+      <div class="scamper-result">
+        <div class="result-icon">🏆</div>
+        <div>
+          <h4>Idea Innovadora Resultante</h4>
+          <p>Sistema de <strong>turno virtual con chatbot de pre-triaje</strong> integrado en la app móvil, combinando
+            los elementos R (Reorganizar) y A (Adaptar) para transformar la experiencia desde el primer contacto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ INNOVACIÓN ════════════ -->
+  <section id="innovacion" class="section">
+    <div class="container">
+      <div class="section-tag">07 — Propuesta Innovadora</div>
+      <h2>MediCare360: Funcionalidades Clave</h2>
+      <p class="section-desc">Soluciones derivadas del proceso de Design Thinking y análisis SCAMPER.</p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-num">01</div>
+          <div class="feature-icon">📅</div>
+          <h4>Agendamiento Digital</h4>
+          <p>El paciente agenda su cita desde la app sin llamar ni acudir presencialmente. Confirmación en menos de 3
+            minutos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">02</div>
+          <div class="feature-icon">🤖</div>
+          <h4>Pre-triaje con Chatbot IA</h4>
+          <p>Asistente virtual evalúa síntomas y clasifica la urgencia de la consulta antes de la llegada al hospital.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">03</div>
+          <div class="feature-icon">🎫</div>
+          <h4>Turno Virtual</h4>
+          <p>El sistema asigna turno digital y notifica al paciente 15 minutos antes de su atención vía push.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">04</div>
+          <div class="feature-icon">🎙️</div>
+          <h4>Comandos de Voz (Manos Libres)</h4>
+          <p>Médicos pueden dictar notas clínicas, registrar evoluciones y emitir órdenes sin tocar el dispositivo.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">05</div>
+          <div class="feature-icon">⚡</div>
+          <h4>Modo Emergencia MIAC</h4>
+          <p>Al detectar el rol y ubicación, el sistema resalta en rojo parpadeante las alergias y datos críticos del
+            paciente.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">06</div>
+          <div class="feature-icon">📊</div>
+          <h4>Panel Médico en Tiempo Real</h4>
+          <p>El médico visualiza el estado de sus pacientes con alertas por nivel de urgencia organizadas por prioridad.
+          </p>
+        </div>
+      </div>
+
+      <!-- Formulario de Encuesta -->
+      <div class="survey-box">
+        <h3>📋 Encuesta de Prioridades UX</h3>
+        <p>¿Qué funcionalidad consideras más importante para el sistema hospitalario?</p>
+        <div class="survey-options" id="surveyOptions">
+          <label class="survey-opt"><input type="radio" name="feature" value="agenda"> Agendamiento digital de
+            citas</label>
+          <label class="survey-opt"><input type="radio" name="feature" value="voz"> Comandos de voz para médicos</label>
+          <label class="survey-opt"><input type="radio" name="feature" value="triaje"> Pre-triaje con Chatbot IA</label>
+          <label class="survey-opt"><input type="radio" name="feature" value="emergencia"> Modo Emergencia MIAC</label>
+          <label class="survey-opt"><input type="radio" name="feature" value="historial"> Historial clínico
+            unificado</label>
+        </div>
+        <button id="surveySubmit" class="btn-survey">Enviar respuesta</button>
+        <div id="surveyResult" class="survey-result hidden"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ EQUIPO ════════════ -->
+  <section id="equipo" class="section section-dark">
+    <div class="container">
+      <div class="section-tag light">08 — Equipo de Investigación</div>
+      <h2>Grupo N° 7 · UNEMI 2026</h2>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar">MB</div>
+          <span>Marco Barrera Caiza</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">GC</div>
+          <span>Genesis Camacho Gallo</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">MC</div>
+          <span>Marlon Cayambe Ases</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">IC</div>
+          <span>Ivan Crespo Clavijo</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">JI</div>
+          <span>Juan Carlos Izurieta</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">JM</div>
+          <span>Jorge Medina Soria</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">MO</div>
+          <span>Marcos Orellana Jaen</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">MP</div>
+          <span>Miguel Pazmiño Quiñonez</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">RQ</div>
+          <span>Ricardo Quiñonez</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">JS</div>
+          <span>José Santillán Márquez</span>
+        </div>
+      </div>
+
+      <div class="docente-box">
+        <strong>Docente:</strong> Msc. Christian Alberto Bermeo Valencia &nbsp;|&nbsp;
+        <strong>Curso:</strong> C1 – 5to Semestre &nbsp;|&nbsp;
+        <strong>Asignatura:</strong> Interfaces y Multimedia
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ FOOTER ════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">Medicare<strong>360</strong></div>
+      <p>Facultad de Ciencias e Ingeniería · Carrera TIC · UNEMI · Milagro, Ecuador</p>
+      <div class="footer-refs">
+        <strong>Referencias:</strong>
+        Allanwood & Beare (2015) · Hassan Montero (2015) · Wood (2015) · Cobarrubias et al. (2023)
+      </div>
+      <a href="#top" class="back-top">↑ Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
